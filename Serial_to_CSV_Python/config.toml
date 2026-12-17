@@ -1,0 +1,26 @@
+[serial]
+# Porta seriale (es. COM3 su Windows, /dev/ttyUSB0 o /dev/ttyACM0 su Linux)
+port = /dev/ttyUSB0
+# Baud rate (es. 9600, 115200)
+baudrate = 115200
+# Timeout di lettura in secondi (float)
+timeout = 1.0
+# Codifica dei caratteri in ingresso (es. utf-8, latin-1, ascii)
+encoding = utf-8
+
+[csv]
+# Separatore atteso nei dati in ingresso e usato in uscita
+delimiter = ,
+# Intestazione opzionale da scrivere se il file di output è nuovo/vuoto
+# Lasciare vuoto se il dispositivo invia già la riga di intestazione o se non serve
+header = timestamp,col1,col2,col3
+# Se true, aggiunge un timestamp locale (ISO 8601) come prima colonna
+add_timestamp = true
+
+[output]
+# Percorso del file di destinazione
+file_path = dati_seriale.csv
+# Intervallo di salvataggio periodico su disco in secondi
+save_interval = 5.0
+# Modalità di scrittura: "append" (accoda/crea) o "overwrite" (sovrascrive all'avvio)
+mode = append

@@ -1,0 +1,39 @@
+{
+  "serial": {
+    "port": "/dev/ttyUSB0",
+    "baudrate": 115200,
+    "timeout": 1.0,
+    "terminator": "LF",
+    "encoding": "UTF-8"
+  },
+  "csv": {
+    "delimiter": ",",
+    "header": "timestamp,ch1,ch2,ch3",
+    "addTimestamp": true
+  },
+  "output": {
+    "filePath": "dati_seriale_matlab.csv",
+    "saveInterval": 5.0,
+    "mode": "append"
+  },
+  "plot": {
+    "enabled": true,
+    "xAxisMode": "sample",
+    "maxPoints": 500,
+    "refreshInterval": 0.05,
+    "plots": [
+      {
+        "title": "Canali 1 e 2 (confronto)",
+        "channels": [1, 2],
+        "yLabel": "Valore",
+        "legend": ["CH1", "CH2"]
+      },
+      {
+        "title": "Canale 3",
+        "channels": [3],
+        "yLabel": "CH3",
+        "legend": ["CH3"]
+      }
+    ]
+  }
+}
